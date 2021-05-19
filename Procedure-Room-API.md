@@ -1,5 +1,8 @@
 Procedure Room API
 
+Ex. https://hims.health.gov.lk/data?name=get_procedures_pending
+
+
 
 Procedure Request Data
 
