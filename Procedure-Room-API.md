@@ -9,3 +9,8 @@ Procedure Request Data
 
 Procedure Response Data
 
+
+Ex. Path Param
+https://hims.health.gov.lk/data/institutions
+https://hims.health.gov.lk/data/institution/1239
+
